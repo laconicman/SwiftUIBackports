@@ -1,0 +1,12 @@
+{
+  "repo_notes": [
+    {
+      "content": "SCOPE — this is a FORK, and the wiki must say so first. The upstream project is shaps80/SwiftUIBackports, and almost everything under Sources/SwiftUIBackports/ is upstream's work, MIT-licensed, documented by upstream's own README.md and LICENSE.md. Do not present the library as this fork's design, and do not re-document upstream's backport catalogue as though it originated here. What this fork adds, and what a page set should actually distinguish, is a small set of local additions on top: a backport of the presentationBackground modifier for iOS 15, backports of the .height and .fraction PresentationDetent cases with a fix deduplicating the iOS 15 fallback detents, a refactor of the UIHostingController detection and of BackgroundClearer to a concrete type, and a rename resolving a Background.swift basename collision. TECH_DEBT.md is this fork's own file, not upstream's, and records the compromises those additions carry — including the deeper refactor presentationBackground still wants and the approximate ordering of sortKey.",
+      "author": "maintainer"
+    },
+    {
+      "content": "STATUS a reader must not miss. This fork is not synchronised with upstream: it carries its own commits while also sitting behind shaps80/SwiftUIBackports by a number of commits, so it is a divergent branch of the library rather than a mirror of current upstream. Anyone evaluating the library itself should read upstream; this repository is worth reading only for the additions above and for the fact that laconicman/SwiftUIPlus depends on this fork rather than on upstream. State that relationship rather than describing this as a general-purpose distribution of SwiftUIBackports.",
+      "author": "maintainer"
+    }
+  ]
+}
